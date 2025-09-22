@@ -1,0 +1,2 @@
+# Galeriaitems
+tienda  galeria 
